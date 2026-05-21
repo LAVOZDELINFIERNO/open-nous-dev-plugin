@@ -1,0 +1,15 @@
+{
+  "name": "open-nous",
+  "owner": {
+    "name": "LAVOZDELINFIERNO",
+    "url": "https://github.com/LAVOZDELINFIERNO"
+  },
+  "plugins": [
+    {
+      "name": "open-nous-dev-plugin",
+      "source": ".",
+      "description": "Personal dev workflow skills",
+      "version": "0.1.0"
+    }
+  ]
+}

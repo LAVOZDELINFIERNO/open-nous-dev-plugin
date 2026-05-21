@@ -1,0 +1,8 @@
+{
+  "name": "open-nous-dev-plugin",
+  "version": "0.1.0",
+  "description": "Personal dev workflow skills: office-hours, multi-angle plan review, ship PR.",
+  "author": "LAVOZDELINFIERNO",
+  "homepage": "https://github.com/LAVOZDELINFIERNO/open-nous-dev-plugin",
+  "license": "MIT"
+}
